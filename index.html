@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog personal sobre diseño web, desarrollo y tecnología">
+    <meta name="author" content="Tu Nombre">
+    <title>Mi Blog Personal | Diseño y Desarrollo Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- HEADER & NAVEGACIÓN -->
+    <header>
+        <nav class="nav-container">
+            <div class="logo">Mi Blog</div>
+            
+            <!-- Menú móvil con checkbox hack (sin JavaScript) -->
+            <input type="checkbox" id="menu-checkbox">
+            <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#posts">Posts</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Bienvenido a Mi Blog</h1>
+            <p>Explorando ideas, compartiendo experiencias y creando contenido que inspira</p>
+            <a href="#posts" class="btn-primary">Ver Posts</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE POSTS -->
+    <main class="container posts-section" id="posts">
+        <h2 class="section-title">Últimas Publicaciones</h2>
+        
+        <div class="posts-grid">
+            <!-- POST 1 -->
+            <article class="post-card">
+                <div class="post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <span class="post-icon">📱</span>
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Tecnología</span>
+                    <h3 class="post-title">El Futuro del Diseño Web</h3>
+                    <p class="post-meta">
+                        <span class="date">15 de Noviembre, 2025</span>
+                        <span class="read-time">5 min lectura</span>
+                    </p>
+                    <p class="post-excerpt">
+                        Exploramos las tendencias más innovadoras en diseño web y cómo están 
+                        transformando la experiencia digital del usuario en la era moderna.
+                    </p>
+                    <a href="#" class="read-more">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- POST 2 -->
+            <article class="post-card">
+                <div class="post-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <span class="post-icon">🎨</span>
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Diseño</span>
+                    <h3 class="post-title">Principios de Diseño UI/UX</h3>
+                    <p class="post-meta">
+                        <span class="date">10 de Noviembre, 2025</span>
+                        <span class="read-time">7 min lectura</span>
+                    </p>
+                    <p class="post-excerpt">
+                        Descubre los fundamentos esenciales para crear interfaces intuitivas 
+                        y experiencias memorables que conecten con tus usuarios.
+                    </p>
+                    <a href="#" class="read-more">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- POST 3 -->
+            <article class="post-card">
+                <div class="post-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <span class="post-icon">💻</span>
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Desarrollo</span>
+                    <h3 class="post-title">CSS Grid vs Flexbox</h3>
+                    <p class="post-meta">
+                        <span class="date">5 de Noviembre, 2025</span>
+                        <span class="read-time">6 min lectura</span>
+                    </p>
+                    <p class="post-excerpt">
+                        Una guía completa sobre cuándo usar cada sistema de layout y cómo 
+                        aprovechar al máximo sus características únicas.
+                    </p>
+                    <a href="#" class="read-more">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- POST 4 -->
+            <article class="post-card">
+                <div class="post-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <span class="post-icon">🚀</span>
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Productividad</span>
+                    <h3 class="post-title">Herramientas para Diseñadores</h3>
+                    <p class="post-meta">
+                        <span class="date">1 de Noviembre, 2025</span>
+                        <span class="read-time">4 min lectura</span>
+                    </p>
+                    <p class="post-excerpt">
+                        Las mejores herramientas y recursos para optimizar tu flujo de 
+                        trabajo como diseñador web moderno.
+                    </p>
+                    <a href="#" class="read-more">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- POST 5 -->
+            <article class="post-card">
+                <div class="post-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <span class="post-icon">🌐</span>
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Web</span>
+                    <h3 class="post-title">Responsive Design en 2025</h3>
+                    <p class="post-meta">
+                        <span class="date">28 de Octubre, 2025</span>
+                        <span class="read-time">8 min lectura</span>
+                    </p>
+                    <p class="post-excerpt">
+                        Técnicas avanzadas y mejores prácticas para crear sitios web que 
+                        se adapten perfectamente a cualquier dispositivo.
+                    </p>
+                    <a href="#" class="read-more">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- POST 6 -->
+            <article class="post-card">
+                <div class="post-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <span class="post-icon">✨</span>
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Inspiración</span>
+                    <h3 class="post-title">Creatividad y Código</h3>
+                    <p class="post-meta">
+                        <span class="date">25 de Octubre, 2025</span>
+                        <span class="read-time">5 min lectura</span>
+                    </p>
+                    <p class="post-excerpt">
+                        Cómo combinar la creatividad artística con habilidades técnicas 
+                        para crear proyectos web excepcionales.
+                    </p>
+                    <a href="#" class="read-more">Leer más →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section class="about-section" id="sobre-mi">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="about-content">
+                <div class="profile-image">
+                    <span>👤</span>
+                </div>
+                <div class="about-text">
+                    <h3>¡Hola! Soy [Tu Nombre]</h3>
+                    <p>
+                        Soy un apasionado del diseño web y el desarrollo frontend. Me encanta 
+                        crear experiencias digitales que sean tanto hermosas como funcionales.
+                    </p>
+                    <p>
+                        En este blog comparto mis conocimientos, proyectos y reflexiones sobre 
+                        diseño, desarrollo web y tecnología en general. Mi objetivo es inspirar 
+                        y ayudar a otros desarrolladores y diseñadores en su camino creativo.
+                    </p>
+                    <p>
+                        Cuando no estoy programando, me gusta explorar nuevas tendencias en diseño, 
+                        leer sobre UX/UI y experimentar con nuevas tecnologías.
+                    </p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">UI/UX</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Suscríbete al Newsletter</h2>
+            <p>Recibe las últimas publicaciones directamente en tu correo</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="tu@email.com" required>
+                <button type="submit" class="btn-primary">Suscribirse</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Mi Blog</h4>
+                    <p>Compartiendo conocimiento sobre diseño y desarrollo web.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#posts">Blog</a></li>
+                        <li><a href="#sobre-mi">Sobre Mí</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Sígueme</h4>
+                    <div class="social-links">
+                        <a href="#" title="GitHub" aria-label="GitHub">💻</a>
+                        <a href="#" title="LinkedIn" aria-label="LinkedIn">💼</a>
+                        <a href="#" title="Twitter" aria-label="Twitter">🐦</a>
+                        <a href="#" title="Email" aria-label="Email">📧</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mi Blog Personal. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
