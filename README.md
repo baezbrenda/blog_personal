@@ -1,21 +1,19 @@
-# Mi Blog Personal - TP Final Diseño Web
+# Mi Blog Personal
 
-## 📋 Descripción
+Blog donde comparto lo que voy aprendiendo en la carrera de Licenciatura en Sistemas.
 
-Blog personal desarrollado como trabajo práctico final para la materia Diseño Web.
-
-## ✨ Características
-
-- Diseño 100% responsive
-- Navegación móvil con menú hamburguesa (CSS-only)
-- Sección de posts con grid layout
-- Formulario de newsletter
-- Efectos hover y transiciones suaves
-- Sin JavaScript (solo HTML + CSS)
-
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías
 
 - HTML5
-- CSS3 (Variables CSS, Grid, Flexbox, Media Queries)
+- CSS3
 
-## 📁 Estructura del Proyecto
+## Estructura
+
+BLOG_PERSONAL/
+├── assets/
+│ └── brendabaez.jpg
+└── index.html
+
+## Sobre el trabajo
+
+Desarrollado para la materia Diseño UXUI. Es un blog responsive hecho solo con HTML y CSS, sin JavaScript.

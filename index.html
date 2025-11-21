@@ -3,248 +3,471 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Blog personal sobre diseño web, desarrollo y tecnología">
-    <meta name="author" content="Tu Nombre">
-    <title>Mi Blog Personal | Diseño y Desarrollo Web</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <title>Brenda Agustina Baez - Blog Personal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #0d0d0d;
+            color: #d4d4d4;
+            line-height: 1.8;
+        }
+
+        header {
+            background: #1a1d23;
+            border-bottom: 1px solid #2a2e35;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1rem;
+            color: #8b8b8b;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        nav {
+            margin-top: 2rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        nav a {
+            color: #9b9b9b;
+            text-decoration: none;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        nav a i {
+            font-size: 0.9rem;
+            color: #00bcd4;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 0 5%;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 4rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid #2a2e35;
+        }
+
+        .intro h2 {
+            font-size: 2rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+        }
+
+        .intro p {
+            font-size: 1.1rem;
+            color: #b4b4b4;
+            max-width: 700px;
+            margin: 0 auto 1rem;
+        }
+
+        .post {
+            margin-bottom: 4rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid #2a2e35;
+        }
+
+        .post-header {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .post-icon {
+            font-size: 1.2rem;
+            color: #00bcd4;
+        }
+
+        .post-date {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.85rem;
+            color: #6b6b6b;
+        }
+
+        .post h3 {
+            font-size: 2rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+        }
+
+        .post p {
+            color: #b4b4b4;
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+        }
+
+        .post h4 {
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin: 2rem 0 1rem 0;
+            color: #ffffff;
+        }
+
+        .post ul,
+        .post ol {
+            margin: 1.5rem 0;
+            padding-left: 2rem;
+            color: #b4b4b4;
+        }
+
+        .post li {
+            margin-bottom: 0.8rem;
+        }
+
+        .post strong {
+            color: #ffffff;
+        }
+
+        .post-image {
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .post-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #2a2e35;
+        }
+
+        .image-caption {
+            font-size: 0.9rem;
+            color: #8b8b8b;
+            font-style: italic;
+            margin-top: 0.5rem;
+        }
+
+        .about-section {
+            background: #1a1d23;
+            padding: 3rem;
+            border: 1px solid #2a2e35;
+            margin: 4rem 0;
+            text-align: center;
+        }
+
+        .about-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: url('assets/images/brendabaez.jpg') center/cover;
+            margin: 0 auto 2rem;
+            border: 3px solid #2a2e35;
+        }
+
+        .about-section h3 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .about-section p {
+            color: #b4b4b4;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .info-items {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            margin: 2rem 0;
+            align-items: center;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: #9b9b9b;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .info-item i {
+            color: #00bcd4;
+            width: 20px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .contact-links a {
+            color: #6b6b6b;
+            font-size: 1.3rem;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        .contact-links a:hover {
+            color: #ffffff;
+        }
+
+        .email-link {
+            display: inline-block;
+            color: #9b9b9b;
+            text-decoration: none;
+            font-family: 'Segoe UI', sans-serif;
+            margin-top: 1rem;
+            transition: color 0.3s;
+        }
+
+        .email-link:hover {
+            color: #ffffff;
+        }
+
+        footer {
+            background: #1a1d23;
+            border-top: 1px solid #2a2e35;
+            padding: 2rem 5%;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.9rem;
+            color: #6b6b6b;
+        }
+
+        @media (max-width: 640px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+
+            .intro h2 {
+                font-size: 1.7rem;
+            }
+
+            .post h3 {
+                font-size: 1.6rem;
+            }
+
+            .about-section {
+                padding: 2rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    <!-- HEADER & NAVEGACIÓN -->
     <header>
-        <nav class="nav-container">
-            <div class="logo">Mi Blog</div>
-            
-            <!-- Menú móvil con checkbox hack (sin JavaScript) -->
-            <input type="checkbox" id="menu-checkbox">
-            <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menú">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
-            
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#posts">Posts</a></li>
-                <li><a href="#sobre-mi">Sobre Mí</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+        <h1>Brenda Agustina Baez</h1>
+        <p>Estudiante de Licenciatura en Sistemas de Información</p>
+        <nav>
+            <ul>
+                <li><a href="#inicio"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="#sobre-mi"><i class="fas fa-user"></i> Sobre mí</a></li>
+                <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- SECCIÓN HERO -->
-    <section class="hero" id="inicio">
-        <div class="hero-content">
-            <h1>Bienvenido a Mi Blog</h1>
-            <p>Explorando ideas, compartiendo experiencias y creando contenido que inspira</p>
-            <a href="#posts" class="btn-primary">Ver Posts</a>
-        </div>
-    </section>
+    <div class="container" id="inicio">
+        <section class="intro">
+            <h2>Hola, bienvenidos a mi blog</h2>
+            <p>Acá comparto mi experiencia como estudiante de Sistemas de Información, lo que voy aprendiendo en la carrera, los desafíos que enfrento y un poco de mi vida más allá de la programación.</p>
+            <p>Si estás estudiando algo similar o te interesa la tecnología, espero que este contenido te sea útil.</p>
+        </section>
 
-    <!-- SECCIÓN DE POSTS -->
-    <main class="container posts-section" id="posts">
-        <h2 class="section-title">Últimas Publicaciones</h2>
-        
-        <div class="posts-grid">
-            <!-- POST 1 -->
-            <article class="post-card">
-                <div class="post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                    <span class="post-icon">📱</span>
-                </div>
-                <div class="post-content">
-                    <span class="post-category">Tecnología</span>
-                    <h3 class="post-title">El Futuro del Diseño Web</h3>
-                    <p class="post-meta">
-                        <span class="date">15 de Noviembre, 2025</span>
-                        <span class="read-time">5 min lectura</span>
-                    </p>
-                    <p class="post-excerpt">
-                        Exploramos las tendencias más innovadoras en diseño web y cómo están 
-                        transformando la experiencia digital del usuario en la era moderna.
-                    </p>
-                    <a href="#" class="read-more">Leer más →</a>
-                </div>
-            </article>
+        <article class="post">
+            <div class="post-header">
+                <i class="fas fa-code post-icon"></i>
+                <p class="post-date">10 de Noviembre, 2025</p>
+            </div>
+            <h3>Mi experiencia con Fundamentos de Programación en Pascal</h3>
+            
+            <div class="post-image">
+                <img src="assets/images/codinglaptop.jpg" alt="Programación en papel">
+                <p class="image-caption">De escribir código en papel a compilarlo en la computadora</p>
+            </div>
+            
+            <p>Fundamentos de Programación fue mi primer contacto real con la programación, y fue bastante particular: aprendimos Pascal escribiendo código en papel. Al principio me costó entender por qué no usábamos directamente la computadora, pero después comprendí que escribir el código a mano te obliga a pensar bien cada línea antes de escribirla.</p>
+            
+            <p>Tener que resolver ejercicios de condicionales, bucles y estructuras sin poder probar el código al instante fue un desafío grande. No podías hacer prueba y error como cuando programás en un IDE. Tenías que estar segura de la lógica antes de escribir. Los primeros parciales fueron complicados, pero de a poco fui mejorando mi capacidad de análisis.</p>
 
-            <!-- POST 2 -->
-            <article class="post-card">
-                <div class="post-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
-                    <span class="post-icon">🎨</span>
-                </div>
-                <div class="post-content">
-                    <span class="post-category">Diseño</span>
-                    <h3 class="post-title">Principios de Diseño UI/UX</h3>
-                    <p class="post-meta">
-                        <span class="date">10 de Noviembre, 2025</span>
-                        <span class="read-time">7 min lectura</span>
-                    </p>
-                    <p class="post-excerpt">
-                        Descubre los fundamentos esenciales para crear interfaces intuitivas 
-                        y experiencias memorables que conecten con tus usuarios.
-                    </p>
-                    <a href="#" class="read-more">Leer más →</a>
-                </div>
-            </article>
+            <h4>Lo que más me ayudó durante la cursada</h4>
+            <ul>
+                <li><strong>Practicar los ejercicios varias veces:</strong> Resolver el mismo problema de diferentes maneras me ayudó a entender mejor la lógica.</li>
+                <li><strong>Estudiar con compañeros:</strong> Comparar soluciones con otros me mostró que hay múltiples formas de resolver un mismo problema.</li>
+                <li><strong>No dejar dudas sin resolver:</strong> Consultar en el momento las cosas que no entendía me evitó arrastrar problemas después.</li>
+            </ul>
 
-            <!-- POST 3 -->
-            <article class="post-card">
-                <div class="post-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
-                    <span class="post-icon">💻</span>
-                </div>
-                <div class="post-content">
-                    <span class="post-category">Desarrollo</span>
-                    <h3 class="post-title">CSS Grid vs Flexbox</h3>
-                    <p class="post-meta">
-                        <span class="date">5 de Noviembre, 2025</span>
-                        <span class="read-time">6 min lectura</span>
-                    </p>
-                    <p class="post-excerpt">
-                        Una guía completa sobre cuándo usar cada sistema de layout y cómo 
-                        aprovechar al máximo sus características únicas.
-                    </p>
-                    <a href="#" class="read-more">Leer más →</a>
-                </div>
-            </article>
+            <p>Al final pude promocionar la materia, lo cual fue muy satisfactorio considerando lo complicado que fue al principio. Ahora en segundo año con Programación Orientada a Objetos en Java, valoro mucho haber tenido esa base sólida de lógica que me dio Pascal.</p>
+        </article>
 
-            <!-- POST 4 -->
-            <article class="post-card">
-                <div class="post-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
-                    <span class="post-icon">🚀</span>
-                </div>
-                <div class="post-content">
-                    <span class="post-category">Productividad</span>
-                    <h3 class="post-title">Herramientas para Diseñadores</h3>
-                    <p class="post-meta">
-                        <span class="date">1 de Noviembre, 2025</span>
-                        <span class="read-time">4 min lectura</span>
-                    </p>
-                    <p class="post-excerpt">
-                        Las mejores herramientas y recursos para optimizar tu flujo de 
-                        trabajo como diseñador web moderno.
-                    </p>
-                    <a href="#" class="read-more">Leer más →</a>
-                </div>
-            </article>
+        <article class="post">
+            <div class="post-header">
+                <i class="fas fa-calculator post-icon"></i>
+                <p class="post-date">5 de Noviembre, 2025</p>
+            </div>
+            <h3>El desafío de las matemáticas en la carrera</h3>
 
-            <!-- POST 5 -->
-            <article class="post-card">
-                <div class="post-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
-                    <span class="post-icon">🌐</span>
-                </div>
-                <div class="post-content">
-                    <span class="post-category">Web</span>
-                    <h3 class="post-title">Responsive Design en 2025</h3>
-                    <p class="post-meta">
-                        <span class="date">28 de Octubre, 2025</span>
-                        <span class="read-time">8 min lectura</span>
-                    </p>
-                    <p class="post-excerpt">
-                        Técnicas avanzadas y mejores prácticas para crear sitios web que 
-                        se adapten perfectamente a cualquier dispositivo.
-                    </p>
-                    <a href="#" class="read-more">Leer más →</a>
-                </div>
-            </article>
+            <div class="post-image">
+                <img src="assets/images/maths.jpg" alt="Apuntes de matemática">
+                <p class="image-caption">Cálculo, Álgebra y Matemática Discreta: un combo intenso</p>
+            </div>
 
-            <!-- POST 6 -->
-            <article class="post-card">
-                <div class="post-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
-                    <span class="post-icon">✨</span>
-                </div>
-                <div class="post-content">
-                    <span class="post-category">Inspiración</span>
-                    <h3 class="post-title">Creatividad y Código</h3>
-                    <p class="post-meta">
-                        <span class="date">25 de Octubre, 2025</span>
-                        <span class="read-time">5 min lectura</span>
-                    </p>
-                    <p class="post-excerpt">
-                        Cómo combinar la creatividad artística con habilidades técnicas 
-                        para crear proyectos web excepcionales.
-                    </p>
-                    <a href="#" class="read-more">Leer más →</a>
-                </div>
-            </article>
-        </div>
-    </main>
+            <p>Las materias de matemática fueron probablemente lo que más me costó adaptarme en la carrera. Entre Cálculo I y II, Álgebra y Matemática Discreta, hubo momentos en los que pensé que no iba a poder seguirle el ritmo a todo.</p>
 
-    <!-- SECCIÓN SOBRE MÍ -->
-    <section class="about-section" id="sobre-mi">
-        <div class="container">
-            <h2 class="section-title">Sobre Mí</h2>
-            <div class="about-content">
-                <div class="profile-image">
-                    <span>👤</span>
+            <p>Cálculo I en primer año fue el primer golpe fuerte. Venía de la secundaria con matemática básica y de repente tenía que entender límites, derivadas e integrales con un nivel de abstracción mucho mayor. Las primeras semanas fueron confusas, pero con paciencia y mucha práctica empecé a entender los conceptos.</p>
+
+            <h4>Estrategias que me funcionaron</h4>
+            <p><strong>Hacer muchos ejercicios:</strong> En matemática no hay forma de zafar sin practicar. Hice todos los ejercicios de la guía, incluso los opcionales.</p>
+
+            <p><strong>Ver videos explicativos:</strong> Cuando no entendía algo en clase, buscaba explicaciones en YouTube. A veces escuchar el mismo concepto explicado de otra forma hace click.</p>
+
+            <p><strong>Grupos de estudio:</strong> Juntarnos a resolver ejercicios fue clave. Cuando uno se traba, otro encuentra el camino, y viceversa.</p>
+
+            <p>Matemática Discreta en segundo año fue diferente pero igual de desafiante. Lógica proposicional, teoría de conjuntos, grafos... todo muy aplicado a la computación pero requiriendo un pensamiento muy estructurado. Lo bueno es que empecé a ver cómo se conecta con programación, especialmente con Algoritmos y Estructuras de Datos.</p>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <i class="fas fa-palette post-icon"></i>
+                <p class="post-date">30 de Octubre, 2025</p>
+            </div>
+            <h3>Mi experiencia con Diseño UX/UI</h3>
+
+            <div class="post-image">
+                <img src="assets/images/figmadesign.jpg" alt="Diseño en Figma">
+                <p class="image-caption">Prototipo de alta fidelidad en Figma</p>
+            </div>
+
+            <p>Diseño UX/UI fue una materia muy interesante en segundo año. Después de tanto código y matemática, tener una materia más visual y creativa fue un cambio refrescante. Aprendimos a usar Figma para crear prototipos de aplicaciones móviles y web, algo completamente nuevo para mí.</p>
+
+            <p>Uno de los proyectos que hicimos fue diseñar un prototipo de alta fidelidad de una aplicación móvil de arte digital. Fue interesante pensar cómo organizar herramientas de dibujo, paletas de colores y capas de una forma que fuera intuitiva para los usuarios.</p>
+
+            <h4>Lo que más me gustó de la materia</h4>
+            <p><strong>Entender al usuario:</strong> Aprendí que diseñar no es solo hacer algo que se vea bien, sino que sea realmente útil y fácil de usar para las personas.</p>
+
+            <p><strong>El proceso creativo:</strong> Empezar con bocetos simples, hacer wireframes, probar diferentes ideas y finalmente crear el diseño de alta fidelidad fue muy satisfactorio.</p>
+
+            <p><strong>Ver el resultado funcionando:</strong> Hacer el prototipo interactivo en Figma y poder navegar por la app como si fuera real fue increíble.</p>
+
+            <p>Esta materia me hizo darme cuenta de que el desarrollo de software no es solo escribir código, sino pensar en toda la experiencia del usuario. Me gustaría seguir profundizando en este área en el futuro.</p>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <i class="fas fa-calendar-alt post-icon"></i>
+                <p class="post-date">22 de Octubre, 2025</p>
+            </div>
+            <h3>Cómo organizo mi tiempo entre estudio y trabajo</h3>
+
+            <div class="post-image">
+                <img src="assets/images/planner.jpg" alt="Planificación semanal">
+                <p class="image-caption">Mi agenda: clave para mantener todo organizado</p>
+            </div>
+            
+            <p>Combinar la facultad con el trabajo y las clases particulares es probablemente uno de los desafíos más grandes que enfrento. Mi rutina incluye la beca por la mañana, clases en la facultad por la tarde, y los fines de semana doy clases de matemática, contabilidad y herramientas de Office.</p>
+
+            <p>Además, estoy yendo al instituto de inglés y en febrero rindo el examen KET. Sumar esto a los trabajos prácticos, parciales y proyectos de la facultad requiere bastante organización y planificación.</p>
+
+            <h4>Mi sistema de organización</h4>
+            <p><strong>Planificación semanal:</strong> Todos los domingos repaso qué tengo que hacer en la semana: entregas, parciales, clases que tengo que preparar. Priorizo según urgencia e importancia.</p>
+
+            <p><strong>Bloques de estudio:</strong> No puedo estudiar muchas horas seguidas, así que divido el tiempo en bloques más cortos con descansos en el medio. Me funciona mejor que intentar maratones de estudio.</p>
+
+            <p><strong>Aprovechar los tiempos muertos:</strong> En el viaje de ida y vuelta a la facultad suelo repasar apuntes o hacer lecturas cortas.</p>
+
+            <p><strong>Actividad física:</strong> Aunque parezca contradictorio, hacer ejercicio me ayuda a rendir mejor. Me despeja la mente y me da más energía para todo lo demás.</p>
+
+            <p>No siempre sale todo perfecto, hay semanas más complicadas que otras, pero tener una estructura me ayuda a mantener todo bajo control y no sentirme tan abrumada.</p>
+        </article>
+
+        <section class="about-section" id="sobre-mi">
+            <div class="about-photo"></div>
+            <h3>Sobre mí</h3>
+            <p>Soy Brenda, tengo 20 años y vivo en Colón, Entre Ríos. Estoy cursando el segundo año de la Licenciatura en Sistemas de Información en la Universidad Autónoma de Entre Ríos (UADER), sede Concepción del Uruguay.</p>
+            <p>Me interesa el desarrollo de software y todo lo relacionado con crear soluciones tecnológicas. Además de estudiar, trabajo como becaria y doy clases particulares de matemática, contabilidad y herramientas de Office. También estoy estudiando inglés y en febrero rindo el examen KET.</p>
+            <p>En mi tiempo libre me gusta hacer ejercicio y tocar el piano. Toco un poco de clásico, blues y jazz. El piano es mi forma de desconectar cuando necesito despejar la cabeza del estudio.</p>
+            
+            <div class="info-items">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Colón, Entre Ríos, Argentina</span>
                 </div>
-                <div class="about-text">
-                    <h3>¡Hola! Soy [Tu Nombre]</h3>
-                    <p>
-                        Soy un apasionado del diseño web y el desarrollo frontend. Me encanta 
-                        crear experiencias digitales que sean tanto hermosas como funcionales.
-                    </p>
-                    <p>
-                        En este blog comparto mis conocimientos, proyectos y reflexiones sobre 
-                        diseño, desarrollo web y tecnología en general. Mi objetivo es inspirar 
-                        y ayudar a otros desarrolladores y diseñadores en su camino creativo.
-                    </p>
-                    <p>
-                        Cuando no estoy programando, me gusta explorar nuevas tendencias en diseño, 
-                        leer sobre UX/UI y experimentar con nuevas tecnologías.
-                    </p>
-                    <div class="skills">
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">UI/UX</span>
-                        <span class="skill-tag">Responsive Design</span>
-                    </div>
+                <div class="info-item">
+                    <i class="fas fa-university"></i>
+                    <span>UADER - Facultad de Ciencia y Tecnología</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Segundo año - Licenciatura en Sistemas de Información</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Becaria y docente particular</span>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- NEWSLETTER -->
-    <section class="newsletter">
-        <div class="container">
-            <h2>Suscríbete al Newsletter</h2>
-            <p>Recibe las últimas publicaciones directamente en tu correo</p>
-            <form class="newsletter-form">
-                <input type="email" placeholder="tu@email.com" required>
-                <button type="submit" class="btn-primary">Suscribirse</button>
-            </form>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer id="contacto">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Mi Blog</h4>
-                    <p>Compartiendo conocimiento sobre diseño y desarrollo web.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Enlaces Rápidos</h4>
-                    <ul>
-                        <li><a href="#inicio">Inicio</a></li>
-                        <li><a href="#posts">Blog</a></li>
-                        <li><a href="#sobre-mi">Sobre Mí</a></li>
-                        <li><a href="#contacto">Contacto</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Sígueme</h4>
-                    <div class="social-links">
-                        <a href="#" title="GitHub" aria-label="GitHub">💻</a>
-                        <a href="#" title="LinkedIn" aria-label="LinkedIn">💼</a>
-                        <a href="#" title="Twitter" aria-label="Twitter">🐦</a>
-                        <a href="#" title="Email" aria-label="Email">📧</a>
-                    </div>
-                </div>
+            
+            <a href="mailto:bbaez5539@gmail.com" class="email-link" id="contacto">
+                <i class="fas fa-envelope"></i> bbaez5539@gmail.com
+            </a>
+            
+            <div class="contact-links">
+                <a title="GitHub"><i class="fab fa-github"></i></a>
+                <a title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a title="Facebook"><i class="fab fa-facebook"></i></a>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Mi Blog Personal. Todos los derechos reservados.</p>
-            </div>
-        </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Brenda Agustina Baez. Desarrollado con HTML y CSS.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem;">Imágenes de <a href="https://unsplash.com" target="_blank" style="color: #00bcd4; text-decoration: none;">Unsplash</a></p>
     </footer>
 </body>
 </html>
